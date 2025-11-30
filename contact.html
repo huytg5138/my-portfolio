@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="vi" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Liên hệ với tôi qua email, social media hoặc form liên hệ trực tuyến">
+    <meta name="keywords" content="liên hệ, contact, email, social media">
+    <meta name="author" content="Your Name">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Liên hệ - ProFile">
+    <meta property="og:description" content="Liên hệ với tôi qua email, social media hoặc form liên hệ trực tuyến">
+    <meta property="og:image" content="./assets/images/og-image.jpg">
+    <meta property="og:type" content="website">
+    
+    <title>Liên hệ - ProFile</title>
+    
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-user-circle me-2"></i>ProFile
+            </a>
+            
+            <!-- Theme Toggle Button -->
+            <button class="btn btn-outline-secondary me-2 d-lg-none" id="themeToggleMobile" type="button">
+                <i class="fas fa-moon" id="themeIconMobile"></i>
+            </button>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="fas fa-home me-1"></i>Trang chủ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            <i class="fas fa-user me-1"></i>Về tôi
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="fas fa-envelope me-1"></i>Liên hệ
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-outline-secondary" id="themeToggle" type="button">
+                            <i class="fas fa-moon" id="themeIcon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header py-5 mt-5">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-3 fade-in">Liên hệ với tôi</h1>
+            <p class="lead text-muted fade-in-delay">Tôi luôn sẵn sàng lắng nghe và hợp tác cùng bạn</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Contact Info -->
+                <div class="col-lg-5">
+                    <div class="contact-info">
+                        <h2 class="fw-bold mb-4">Thông tin liên hệ</h2>
+                        <p class="text-muted mb-4">
+                            Đừng ngại liên hệ với tôi! Tôi luôn sẵn sàng thảo luận về dự án mới, 
+                            ý tưởng sáng tạo hoặc cơ hội hợp tác.
+                        </p>
+
+                        <!-- Contact Item: Email -->
+                        <div class="contact-item d-flex align-items-start mb-4">
+                            <div class="contact-icon me-3">
+                                <div class="icon-wrapper bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                                    <i class="fas fa-envelope fa-lg"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold mb-1">Email</h5>
+                                <p class="text-muted mb-0">huytrinh548@gmail.com</p>
+                                <a href="mailto:huytrinh548@gmail.com" class="text-decoration-none">
+                                    Gửi email <i class="fas fa-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Contact Item: Phone -->
+                        <div class="contact-item d-flex align-items-start mb-4">
+                            <div class="contact-icon me-3">
+                                <div class="icon-wrapper bg-success text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                                    <i class="fas fa-phone fa-lg"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold mb-1">Điện thoại</h5>
+                                <p class="text-muted mb-0">+84 949863407
+                                    
+                                </p>
+                                <a href="tel:+84949863407" class="text-decoration-none">
+                                    Gọi ngay <i class="fas fa-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Contact Item: Location -->
+                        <div class="contact-item d-flex align-items-start mb-4">
+                            <div class="contact-icon me-3">
+                                <div class="icon-wrapper bg-info text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                                    <i class="fas fa-map-marker-alt fa-lg"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold mb-1">Địa chỉ</h5>
+                                <p class="text-muted mb-0">Cần Thơ, Việt Nam</p>
+                            </div>
+                        </div>
+
+                        <!-- Social Media Links -->
+                        <div class="social-links-contact mt-5">
+                            <h5 class="fw-bold mb-3">Kết nối với tôi</h5>
+                            <div class="d-flex gap-3 flex-wrap">
+                                <a href="https://www.facebook.com/huytg.05" class="btn btn-outline-primary btn-lg rounded-circle" style="width: 55px; height: 55px;" target="_blank" aria-label="Facebook" title="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="https://discord.com/users/giahuy3369" class="btn btn-outline-primary btn-lg rounded-circle" style="width: 55px; height: 55px;" target="_blank" aria-label="Discord" title="Discord">
+                                    <i class="fab fa-discord"></i>
+                                </a>
+                                <a href="https://github.com/huytg5138" class="btn btn-outline-dark btn-lg rounded-circle" style="width: 55px; height: 55px;" target="_blank" aria-label="GitHub" title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://www.tiktok.com/@huytg.05" class="btn btn-outline-dark btn-lg rounded-circle" style="width: 55px; height: 55px;" target="_blank" aria-label="TikTok" title="TikTok">
+                                    <i class="fab fa-tiktok"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="col-lg-7">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4 p-md-5">
+                            <h3 class="fw-bold mb-4">Gửi tin nhắn</h3>
+                            
+                            <!-- Alert Success -->
+                            <div class="alert alert-success d-none" id="successAlert" role="alert">
+                                <i class="fas fa-check-circle me-2"></i>
+                                <strong>Thành công!</strong> Tin nhắn của bạn đã được gửi. Tôi sẽ phản hồi sớm nhất có thể.
+                            </div>
+
+                            <!-- Alert Error -->
+                            <div class="alert alert-danger d-none" id="errorAlert" role="alert">
+                                <i class="fas fa-exclamation-circle me-2"></i>
+                                <strong>Lỗi!</strong> <span id="errorMessage">Có lỗi xảy ra. Vui lòng thử lại sau.</span>
+                            </div>
+
+                            <form id="contactForm" novalidate>
+                                <div class="row g-3">
+                                    <!-- Name Field -->
+                                    <div class="col-md-6">
+                                        <label for="name" class="form-label fw-semibold">
+                                            Họ và tên <span class="text-danger">*</span>
+                                        </label>
+                                        <input type="text" class="form-control form-control-lg" id="name" name="name" placeholder="Nguyễn Văn A" required>
+                                        <div class="invalid-feedback">
+                                            Vui lòng nhập họ và tên của bạn.
+                                        </div>
+                                    </div>
+
+                                    <!-- Email Field -->
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label fw-semibold">
+                                            Email <span class="text-danger">*</span>
+                                        </label>
+                                        <input type="email" class="form-control form-control-lg" id="email" name="email" placeholder="@gmail.com" required>
+                                        <div class="invalid-feedback">
+                                            Vui lòng nhập địa chỉ email hợp lệ.
+                                        </div>
+                                    </div>
+
+                                    <!-- Phone Field -->
+                                    <div class="col-md-6">
+                                        <label for="phone" class="form-label fw-semibold">
+                                            Số điện thoại
+                                        </label>
+                                        <input type="tel" class="form-control form-control-lg" id="phone" name="phone" placeholder="0123456789">
+                                    </div>
+
+                                    <!-- Subject Field -->
+                                    <div class="col-md-6">
+                                        <label for="subject" class="form-label fw-semibold">
+                                            Chủ đề <span class="text-danger">*</span>
+                                        </label>
+                                        <input type="text" class="form-control form-control-lg" id="subject" name="subject" placeholder="Thảo luận về gì nè" required>
+                                        <div class="invalid-feedback">
+                                            Vui lòng nhập chủ đề tin nhắn.
+                                        </div>
+                                    </div>
+
+                                    <!-- Message Field -->
+                                    <div class="col-12">
+                                        <label for="message" class="form-label fw-semibold">
+                                            Nội dung <span class="text-danger">*</span>
+                                        </label>
+                                        <textarea class="form-control form-control-lg" id="message" name="message" rows="6" placeholder="Viết tin nhắn bạn cần nhắn cho mình ở đây nhé !" required></textarea>
+                                        <div class="invalid-feedback">
+                                            Vui lòng nhập nội dung tin nhắn.
+                                        </div>
+                                    </div>
+
+                                    <!-- Submit Button -->
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-primary btn-lg w-100" id="submitBtn">
+                                            <i class="fas fa-paper-plane me-2"></i>
+                                            <span id="submitText">Gửi tin nhắn</span>
+                                            <span id="submitSpinner" class="spinner-border spinner-border-sm ms-2 d-none" role="status" aria-hidden="true"></span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section (Optional) -->
+    <section class="map-section py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold mb-3">Vị trí</h2>
+                <p class="text-muted">Cần Thơ, Việt Nam</p>
+            </div>
+            <div class="ratio ratio-21x9 rounded shadow-sm">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60405.145563509876!2d105.71637046458315!3d10.034184408545471!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31a0629f6de3edb7%3A0x527f09dbfb20b659!2zQ-G6p24gVGjGoSwgTmluaCBLaeG7gXUsIEPhuqduIFRoxqEsIFZp4buHdCBOYW0!5e1!3m2!1svi!2s!4v1763916230541!5m2!1svi!2s" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Bản đồ vị trí Cần Thơ">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">
+                        <i class="fas fa-copyright me-1"></i>
+                        2024 ProFile. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">
+                        Được tạo bởi huytg.05
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="./assets/js/main.js"></script>
+    <script src="./assets/js/contact.js"></script>
+</body>
+</html>

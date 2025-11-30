@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="vi" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Khám phá quan điểm sống, giá trị cốt lõi và câu chuyện của tôi">
+    <meta name="keywords" content="về tôi, quan điểm, giá trị sống, câu chuyện, mục tiêu">
+    <meta name="author" content="Your Name">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Về tôi - ProFile">
+    <meta property="og:description" content="Khám phá quan điểm sống, giá trị cốt lõi và câu chuyện của tôi">
+    <meta property="og:image" content="./assets/images/og-image.jpg">
+    <meta property="og:type" content="website">
+
+    <title>Về tôi - ProFile</title>
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <!-- Header/Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-user-circle me-2"></i>ProFile
+            </a>
+
+            <!-- Theme Toggle Button -->
+            <button class="btn btn-outline-secondary me-2 d-lg-none" id="themeToggleMobile" type="button">
+                <i class="fas fa-moon" id="themeIconMobile"></i>
+            </button>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="fas fa-home me-1"></i>Trang chủ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            <i class="fas fa-user me-1"></i> Về tôi
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="fas fa-envelope me-1"></i>Liên hệ
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-outline-secondary" id="themeToggle" type="button">
+                            <i class="fas fa-moon" id="themeIcon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header py-5 mt-5">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-3 fade-in">Về tôi</h1>
+            <p class="lead text-muted fade-in-delay">Khám phá quan điểm, giá trị sống và câu chuyện của tôi</p>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about-intro py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <div class="about-image-wrapper text-center">
+                        <img src="./assets/images/avatar.jpg" alt="About Me" class="img-fluid rounded shadow-lg"
+                            width="400">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <h2 class="fw-bold mb-4">Xin chào! Đây là câu chuyện của tôi</h2>
+                    <p class="lead mb-3">
+                        Tôi tin rằng mỗi người đều có một hành trình riêng, với những trải nghiệm và
+                        bài học đặc biệt. Đối với tôi, cuộc sống là một quá trình không ngừng học hỏi,
+                        khám phá và phát triển bản thân.
+                    </p>
+                    <p class="mb-3">
+                        <i class="fas fa-quote-left text-primary me-2"></i>
+                        <em>"Hãy sống với đam mê, làm việc với trái tim và luôn giữ vững niềm tin vào bản thân"</em>
+                    </p>
+                    <p class="mb-4">
+                        Tôi không chỉ tập trung vào việc đạt được mục tiêu, mà còn trân trọng hành trình
+                        đến với nó. Mỗi thử thách là một cơ hội, mỗi thất bại là một bài học, và mỗi thành công
+                        là động lực để tiếp tục tiến về phía trước.
+                    </p>
+                    <a href="#story" class="btn btn-primary btn-lg me-2 mb-2">
+                        <i class="fas fa-book me-2"></i>Đọc thêm về tôi
+                    </a>
+                    <a href="contact.html" class="btn btn-outline-primary btn-lg mb-2">
+                        <i class="fas fa-envelope me-2"></i>Liên hệ
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section class="values-section py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Giá trị cốt lõi</h2>
+                <p class="lead text-muted">Những nguyên tắc định hướng cuộc sống của tôi</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Value 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm h-100 text-center hover-lift">
+                        <div class="card-body p-4">
+                            <div class="value-icon mb-3">
+                                <i class="fas fa-lightbulb fa-3x text-primary"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Học hỏi liên tục</h4>
+                            <p class="text-muted mb-0">
+                                Không bao giờ ngừng khám phá kiến thức mới. Mỗi ngày là cơ hội để trở nên tốt hơn.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Value 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm h-100 text-center hover-lift">
+                        <div class="card-body p-4">
+                            <div class="value-icon mb-3">
+                                <i class="fas fa-heart fa-3x text-danger"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Đam mê thực sự</h4>
+                            <p class="text-muted mb-0">
+                                Làm việc với tất cả tâm huyết và nhiệt huyết. Đam mê là động lực mạnh mẽ nhất.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Value 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm h-100 text-center hover-lift">
+                        <div class="card-body p-4">
+                            <div class="value-icon mb-3">
+                                <i class="fas fa-users fa-3x text-success"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Hợp tác cùng phát triển</h4>
+                            <p class="text-muted mb-0">
+                                Tin vào sức mạnh của đội nhóm. Cùng nhau chúng ta đi xa hơn.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Value 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm h-100 text-center hover-lift">
+                        <div class="card-body p-4">
+                            <div class="value-icon mb-3">
+                                <i class="fas fa-star fa-3x text-warning"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Chất lượng hàng đầu</h4>
+                            <p class="text-muted mb-0">
+                                Luôn hướng đến sự hoàn thiện và xuất sắc trong mọi công việc.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Story Section -->
+    <section id="story" class="story-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Câu chuyện của tôi</h2>
+                <p class="lead text-muted">Hành trình và những trải nghiệm đã định hình con người tôi</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <!-- Story Card -->
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body p-4 p-md-5">
+                            <div class="row align-items-center mb-4">
+                                <div class="col-md-2 text-center mb-3 mb-md-0">
+                                    <i class="fas fa-book-open fa-4x text-primary"></i>
+                                </div>
+                                <div class="col-md-10">
+                                    <h3 class="fw-bold mb-3">Hành trình khám phá bản thân</h3>
+                                    <p class="text-muted mb-0">
+                                        Cuộc sống là một cuộn sách đầy màu sắc, và mỗi chương đều mang lại những
+                                        bài học quý giá. Tôi bắt đầu hành trình của mình với một niềm đam mê đơn giản:
+                                        muốn tạo ra điều gì đó có ý nghĩa, có thể đóng góp cho cộng đồng và làm cho
+                                        cuộc sống của mọi người tốt đẹp hơn.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <div class="d-flex">
+                                        <i class="fas fa-seedling text-success fa-2x me-3 mt-1"></i>
+                                        <div>
+                                            <h5 class="fw-bold mb-2">Khởi đầu</h5>
+                                            <p class="text-muted mb-0">
+                                                Từ những ngày đầu tiên, tôi đã nhận ra rằng thành công không đến từ
+                                                tài năng bẩm sinh, mà từ sự kiên trì và nỗ lực không ngừng nghỉ.
+                                                Mỗi thất bại là một bài học, mỗi khó khăn là cơ hội để trưởng thành.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 mb-4">
+                                    <div class="d-flex">
+                                        <i class="fas fa-mountain text-primary fa-2x me-3 mt-1"></i>
+                                        <div>
+                                            <h5 class="fw-bold mb-2">Thử thách</h5>
+                                            <p class="text-muted mb-0">
+                                                Con đường không phải lúc nào cũng bằng phẳng. Có những lúc tôi cảm thấy
+                                                như muốn từ bỏ, nhưng chính những thử thách đó đã dạy tôi về sự kiên
+                                                nhẫn,
+                                                nghị lực và tầm quan trọng của việc không bao giờ bỏ cuộc.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 mb-4 mb-md-0">
+                                    <div class="d-flex">
+                                        <i class="fas fa-compass text-warning fa-2x me-3 mt-1"></i>
+                                        <div>
+                                            <h5 class="fw-bold mb-2">Định hướng</h5>
+                                            <p class="text-muted mb-0">
+                                                Tôi học được rằng quan trọng nhất không phải là đích đến, mà là hành
+                                                trình.
+                                                Việc có mục tiêu rõ ràng và giá trị sống đúng đắn giúp tôi luôn giữ vững
+                                                phương hướng, dù có gặp phải bất kỳ khó khăn nào.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="d-flex">
+                                        <i class="fas fa-rocket text-danger fa-2x me-3 mt-1"></i>
+                                        <div>
+                                            <h5 class="fw-bold mb-2">Tương lai</h5>
+                                            <p class="text-muted mb-0">
+                                                Hôm nay, tôi tiếp tục viết tiếp câu chuyện của mình với sự tự tin và
+                                                quyết tâm.
+                                                Tôi mong muốn không chỉ phát triển bản thân mà còn truyền cảm hứng và hỗ
+                                                trợ
+                                                những người xung quanh cùng tiến bộ.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Philosophy Card -->
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body p-4 p-md-5">
+                            <h3 class="fw-bold mb-4 text-center">
+                                <i class="fas fa-heart text-danger me-2"></i>
+                                Sở thích & Đam mê
+                            </h3>
+
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <div class="philosophy-item p-3 rounded bg-light">
+                                        <h5 class="fw-bold mb-2">
+                                            <i class="fas fa-gamepad text-primary me-2"></i>
+                                            Chiến thuật & Game FPS
+                                        </h5>
+                                        <p class="text-muted mb-0">
+                                            Tôi yêu thích việc chơi các trò chơi chiến thuật và FPS như CS:GO, PUPG,
+                                            FREE FIRE, COSSFIRE,...
+                                            nơi tôi có thể rèn luyện kỹ năng tư duy chiến lược và phản xạ nhanh.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="philosophy-item p-3 rounded bg-light">
+                                        <h5 class="fw-bold mb-2">
+                                            <i class="fas fa-headphones-alt text-info me-2"></i>
+                                            Thưởng thức Âm nhạc
+                                        </h5>
+                                        <p class="text-muted mb-0">
+                                            Âm nhạc là nguồn cảm hứng vô tận. Tôi thường nghe các bản nhạc Lofi hoặc
+                                            Indie khi viết code để tăng sự tập trung, hoặc Chill-out để thư giãn sau giờ
+                                            làm việc.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="philosophy-item p-3 rounded bg-light">
+                                        <h5 class="fw-bold mb-2">
+                                            <i class="fas fa-globe-asia text-success me-2"></i>
+                                            Khám phá & Trải nghiệm
+                                        </h5>
+                                        <p class="text-muted mb-0">
+                                            Luôn tò mò về thế giới xung quanh. Tìm hiểu những điều mới mẻ. Tôi thích
+                                            những thứ mới mẻ, đặt
+                                            chân đến những vùng đất lạ, những mảnh đất chưa từng đặt chân đến hoặc đơn
+                                            giản là thử những món ăn chưa từng nếm
+                                            thử.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="philosophy-item p-3 rounded bg-light">
+                                        <h5 class="fw-bold mb-2">
+                                            <i class="fas fa-laptop text-warning me-2"></i>
+                                            Đam mê Thiết bị & Setup
+                                        </h5>
+                                        <p class="text-muted mb-0">
+                                            Là một tín đồ của thế giới công nghệ. Tôi dành sự quan tâm đặc biệt
+                                            cho smartphone, PC, bàn phím cơ và các món phụ kiện độc đáo. Tôi thích trải
+                                            nghiệm những thiết bị mới và tối ưu không gian làm việc (setup) của mình.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goals & Aspirations Section -->
+    <section class="goals-section py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Mục tiêu & Khát vọng</h2>
+                <p class="lead text-muted">Những điều tôi hướng tới trong tương lai</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="row g-4">
+                        <!-- Short Term Goals -->
+                        <div class="col-md-4">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4 text-center">
+                                    <div class="goal-icon mb-3">
+                                        <i class="fas fa-calendar-day fa-3x text-primary"></i>
+                                    </div>
+                                    <h4 class="fw-bold mb-3">Ngắn hạn</h4>
+                                    <ul class="list-unstyled text-start">
+                                        <li class="mb-3">
+                                            <i class="fas fa-arrow-right text-primary me-2"></i>
+                                            Phát triển kỹ năng chuyên môn sâu
+                                        </li>
+                                        <li class="mb-3">
+                                            <i class="fas fa-arrow-right text-primary me-2"></i>
+                                            Xây dựng thói quen học tập hiệu quả
+                                        </li>
+                                        <li class="mb-3">
+                                            <i class="fas fa-arrow-right text-primary me-2"></i>
+                                            Mở rộng mạng lưới kết nối
+                                        </li>
+                                        <li class="mb-0">
+                                            <i class="fas fa-arrow-right text-primary me-2"></i>
+                                            Cải thiện sức khỏe thể chất và tinh thần
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mid Term Goals -->
+                        <div class="col-md-4">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4 text-center">
+                                    <div class="goal-icon mb-3">
+                                        <i class="fas fa-calendar-week fa-3x text-success"></i>
+                                    </div>
+                                    <h4 class="fw-bold mb-3">Trung hạn</h4>
+                                    <ul class="list-unstyled text-start">
+                                        <li class="mb-3">
+                                            <i class="fas fa-arrow-right text-success me-2"></i>
+                                            Trở thành chuyên gia trong lĩnh vực
+                                        </li>
+                                        <li class="mb-3">
+                                            <i class="fas fa-arrow-right text-success me-2"></i>
+                                            Tham gia các dự án có ý nghĩa
+                                        </li>
+                                        <li class="mb-3">
+                                            <i class="fas fa-arrow-right text-success me-2"></i>
+                                            Chia sẻ kiến thức với cộng đồng
+                                        </li>
+                                        <li class="mb-0">
+                                            <i class="fas fa-arrow-right text-success me-2"></i>
+                                            Đạt được sự cân bằng trong cuộc sống
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Long Term Goals -->
+                        <div class="col-md-4">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4 text-center">
+                                    <div class="goal-icon mb-3">
+                                        <i class="fas fa-calendar-alt fa-3x text-warning"></i>
+                                    </div>
+                                    <h4 class="fw-bold mb-3">Dài hạn</h4>
+                                    <ul class="list-unstyled text-start">
+                                        <li class="mb-3">
+                                            <i class="fas fa-arrow-right text-warning me-2"></i>
+                                            Tạo ra tác động tích cực cho xã hội
+                                        </li>
+                                        <li class="mb-3">
+                                            <i class="fas fa-arrow-right text-warning me-2"></i>
+                                            Xây dựng di sản có giá trị lâu dài
+                                        </li>
+                                        <li class="mb-3">
+                                            <i class="fas fa-arrow-right text-warning me-2"></i>
+                                            Truyền cảm hứng cho thế hệ sau
+                                        </li>
+                                        <li class="mb-0">
+                                            <i class="fas fa-arrow-right text-warning me-2"></i>
+                                            Sống một cuộc đời không hối tiếc
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                 <div class="card border-0 shadow-sm mt-4">
+    <div class="card-body p-4 p-md-5">
+        <h3 class="fw-bold mb-4 text-center">
+            <i class="fas fa-address-card text-primary me-2"></i>
+            Thông tin cơ bản
+        </h3>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="trait-item d-flex align-items-start">
+                    <div class="trait-icon me-3">
+                        <i class="fas fa-user-graduate fa-2x text-primary"></i>
+                    </div>
+                    <div>
+                        <h5 class="fw-bold mb-2">Sinh viên Năm 3</h5>
+                        <p class="text-muted mb-0">
+                            Hiện đang là sinh viên năm thứ 3, chuyên ngành Công nghệ thông tin. 
+                            Đang trong giai đoạn trau dồi kiến thức chuyên sâu và thực chiến.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="trait-item d-flex align-items-start">
+                    <div class="trait-icon me-3">
+                        <i class="fas fa-map-marked-alt fa-2x text-success"></i>
+                    </div>
+                    <div>
+                        <h5 class="fw-bold mb-2">Quê hương Cà Mau</h5>
+                        <p class="text-muted mb-0">
+                            Sinh ra và lớn lên tại đất mũi Cà Mau. Nơi đây đã nuôi dưỡng tính cách 
+                            chân chất, phóng khoáng và ý chí phấn đấu của tôi.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="trait-item d-flex align-items-start">
+                    <div class="trait-icon me-3">
+                        <i class="fas fa-city fa-2x text-info"></i>
+                    </div>
+                    <div>
+                        <h5 class="fw-bold mb-2">Sống tại Cần Thơ</h5>
+                        <p class="text-muted mb-0">
+                            Hiện đang sinh sống và học tập tại TP. Cần Thơ. Môi trường năng động 
+                            nơi đây giúp tôi có nhiều cơ hội giao lưu và phát triển bản thân.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="trait-item d-flex align-items-start">
+                    <div class="trait-icon me-3">
+                        <i class="fas fa-laptop-code fa-2x text-warning"></i>
+                    </div>
+                    <div>
+                        <h5 class="fw-bold mb-2">Định hướng nghề nghiệp</h5>
+                        <p class="text-muted mb-0">
+                            Tập trung phát triển kỹ năng Lập trình Web và tư duy giải quyết vấn đề, 
+                            hướng tới mục tiêu trở thành một Full-stack Developer chuyên nghiệp.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Life Balance Section -->
+    <section class="life-balance-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Cuộc sống cân bằng</h2>
+                <p class="lead text-muted">Những điều mang lại niềm vui và ý nghĩa cho cuộc sống tôi</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Interest 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm text-center h-100 hover-lift">
+                        <div class="card-body p-4">
+                            <div class="interest-icon mb-3">
+                                <i class="fas fa-book-reader fa-3x text-primary"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Đọc sách & Học hỏi</h5>
+                            <p class="text-muted mb-0">
+                                Khám phá tri thức mới qua sách vở, bài viết và khóa học online.
+                                Tri thức là kho báu vô giá.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interest 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm text-center h-100 hover-lift">
+                        <div class="card-body p-4">
+                            <div class="interest-icon mb-3">
+                                <i class="fas fa-hiking fa-3x text-success"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Khám phá thiên nhiên</h5>
+                            <p class="text-muted mb-0">
+                                Tận hưởng không khí trong lành, chiêm ngưỡng vẻ đẹp thiên nhiên
+                                giúp tôi nạp lại năng lượng.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interest 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm text-center h-100 hover-lift">
+                        <div class="card-body p-4">
+                            <div class="interest-icon mb-3">
+                                <i class="fas fa-users fa-3x text-warning"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Kết nối cộng đồng</h5>
+                            <p class="text-muted mb-0">
+                                Gặp gỡ người mới, chia sẻ kinh nghiệm và học hỏi từ những câu chuyện
+                                của mọi người.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interest 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm text-center h-100 hover-lift">
+                        <div class="card-body p-4">
+                            <div class="interest-icon mb-3">
+                                <i class="fas fa-heart fa-3x text-danger"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Hoạt động thiện nguyện</h5>
+                            <p class="text-muted mb-0">
+                                Đóng góp cho cộng đồng qua các hoạt động từ thiện, chia sẻ
+                                yêu thương với những người cần giúp đỡ.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quote Section -->
+            <div class="row mt-5">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card border-0 shadow-sm bg-primary text-white">
+                        <div class="card-body p-4 p-md-5 text-center">
+                            <i class="fas fa-quote-left fa-2x mb-3 opacity-50"></i>
+                            <h4 class="fw-bold mb-3 fst-italic">
+                                "Cuộc sống không phải là về việc tìm kiếm chính mình.
+                                Cuộc sống là về việc tạo ra chính mình."
+                            </h4>
+                            <p class="mb-0 opacity-75">— George Bernard Shaw</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5 bg-gradient"
+        style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+        <div class="container text-center text-white">
+            <h2 class="display-5 fw-bold mb-3">Hãy kết nối với tôi!</h2>
+            <p class="lead mb-4">
+                Tôi luôn vui vẻ khi được gặp gỡ những người mới, chia sẻ ý tưởng và cùng nhau
+                tạo ra những điều tích cực. Đừng ngần ngại liên hệ với tôi!
+            </p>
+            <div>
+                <a href="contact.html" class="btn btn-light btn-lg me-2 mb-2">
+                    <i class="fas fa-envelope me-2"></i>Gửi tin nhắn
+                </a>
+                <a href="#story" class="btn btn-light btn-lg mb-2">
+                    <i class="fas fa-arrow-up me-2"></i>Đọc lại câu chuyện
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">
+                        <i class="fas fa-copyright me-1"></i>
+                        2024 ProFile. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">
+                        Được tạo bởi huytg.05
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="./assets/js/main.js"></script>
+</body>
+
+</html>
